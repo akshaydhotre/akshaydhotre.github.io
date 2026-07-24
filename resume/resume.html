@@ -1,0 +1,147 @@
+<!doctype html>
+<!--
+  Editable source for public/resume.pdf.
+  Rebuild after editing:
+  "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser" --headless \
+    --print-to-pdf="public/resume.pdf" --no-pdf-header-footer "file://$PWD/resume/resume.html"
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Akshay Dhotre — Resume</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.6pt; line-height: 1.45; color: #241f16;
+  }
+  a { color: #241f16; text-decoration: none; }
+  .serif { font-family: Georgia, "Times New Roman", serif; }
+  .accent { color: #b45309; }
+
+  header { margin-bottom: 10pt; }
+  h1 { font-family: Georgia, serif; font-size: 21pt; font-weight: normal; letter-spacing: 0.2pt; }
+  .role { font-size: 10.5pt; color: #b45309; margin-top: 2pt; }
+  .contact { font-size: 8.8pt; color: #5c5547; margin-top: 4pt; }
+  .contact span { margin: 0 3pt; color: #9a9280; }
+
+  h2 {
+    font-family: Georgia, serif; font-size: 11.5pt; font-weight: normal;
+    color: #241f16; border-bottom: 0.8pt solid #b45309;
+    padding-bottom: 2pt; margin: 11pt 0 6pt;
+    break-after: avoid;
+  }
+  p.summary { color: #3d372c; }
+
+  .job { margin-bottom: 8pt; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-head .co { font-family: Georgia, serif; font-size: 10.5pt; }
+  .job-head .co small { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 9.6pt; color: #5c5547; }
+  .dates { font-size: 8.6pt; color: #9a9280; white-space: nowrap; }
+  ul { margin: 3pt 0 0 11pt; }
+  li { margin-bottom: 1.5pt; color: #3d372c; }
+  li::marker { color: #b45309; }
+  .metric { color: #b45309; }
+
+  .grid > div { break-inside: avoid; }
+  .grid dt { float: left; width: 88pt; font-weight: 600; font-size: 8.8pt; color: #241f16; }
+  .grid dd { margin-left: 94pt; margin-bottom: 2.5pt; color: #3d372c; }
+
+  .proj { margin-bottom: 3pt; color: #3d372c; }
+  .proj b { font-weight: 600; color: #241f16; }
+  .edu { margin-bottom: 2.5pt; color: #3d372c; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Akshay Dhotre</h1>
+  <div class="role">Staff AI Engineer · Agentic AI</div>
+  <div class="contact">
+    Pune, India <span>·</span> +91 9766115159 <span>·</span>
+    <a href="mailto:akshay.dhotre@zohomail.in">akshay.dhotre@zohomail.in</a> <span>·</span>
+    <a href="https://github.com/akshayDhotre">github.com/akshayDhotre</a> <span>·</span>
+    <a href="https://www.linkedin.com/in/akshaydhotre/">linkedin.com/in/akshaydhotre</a>
+  </div>
+</header>
+
+<p class="summary">
+  Staff AI Engineer with 10 years in IT and 7+ years building production ML, NLP, and LLM
+  systems across contract intelligence, healthcare, and semiconductor EDA — with
+  <b>$1M+ in documented business value</b> delivered through end-to-end ownership, from
+  architecture and modelling to deployment and observability. Hybrid-AI approach:
+  deterministic rules, classical ML, and generative AI, each where the problem needs it.
+</p>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <div class="job-head">
+    <span class="co">Lattice Semiconductor <small>— Staff AI Engineer, Agentic AI</small></span>
+    <span class="dates">May 2026 – Present · Pune</span>
+  </div>
+  <ul>
+    <li>Building LLM orchestration frameworks and RAG systems within the EDA software stack to accelerate development pipelines for low-power FPGAs.</li>
+    <li>Designing retrieval and agent workflows to semiconductor-grade requirements — precision, traceability, and determinism as first-class constraints.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <span class="co">Evolent Health International <small>— Lead Data Scientist (Technical IC)</small></span>
+    <span class="dates">Nov 2022 – May 2026 · Pune</span>
+  </div>
+  <ul>
+    <li>Led hybrid AI decisioning platform (rules + classical ML + LLMs) automating clinical prior authorization: automation rate <span class="metric">6% → 45%</span>, $1M+ documented value; Hall of Fame Award 2025.</li>
+    <li>Built document ingestion pipeline (OCR → NLP → GenAI) with Airflow orchestration: <span class="metric">50–60% faster</span> processing, ~$0.5M annual savings.</li>
+    <li>Shipped patient summarisation platform — RAG with dense embeddings, GPT-4/Claude, source citation: <span class="metric">70–80% reduction</span> in clinician review time.</li>
+    <li>Built Health Policy Intelligence tool: multi-source NLP + LLM query answering with citation-backed responses.</li>
+    <li>Designed multi-layer GenAI guardrails — JSON schema validation, rule checks, self-critique loops, HIPAA audit logging — plus production MLOps observability, CI/CD for AI, and AWS → Azure migration.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <span class="co">Icertis Solutions <small>— Senior Software Engineer, AI/ML (R&amp;D)</small></span>
+    <span class="dates">Jun 2019 – Nov 2022 · Pune</span>
+  </div>
+  <ul>
+    <li>Built end-to-end NLP pipelines for contract intelligence — OCR, NER, and information extraction over legal documents at enterprise scale.</li>
+    <li>Migrated extraction stack from classical ML to BERT-class transformers; ONNX runtime optimisation for inference latency.</li>
+    <li>Delivered MLOps workflows, client fine-tuning projects, and pre-sales AI PoCs for Fortune 500 customers.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <span class="co">Earlier</span>
+    <span class="dates">Jul 2016 – Apr 2019</span>
+  </div>
+  <ul>
+    <li><b>Intellection Software</b> (Dec 2018 – Apr 2019): Python analytics, real-time API integrations, blockchain PoCs.</li>
+    <li><b>IBM India</b> (Jul 2016 – Nov 2018): mainframe healthcare systems (COBOL/JCL), Python automation.</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<dl class="grid">
+  <div><dt>GenAI &amp; LLMs</dt><dd>GPT-4, Claude, Llama, Mistral · prompt engineering &amp; structured output · SFT/LoRA fine-tuning (incl. MLX) · hallucination control · evaluation with Ragas, DeepEval, Promptfoo</dd></div>
+  <div><dt>RAG</dt><dd>hybrid retrieval, reranking, hierarchical multi-stage RAG · Azure AI Search, Pinecone, FAISS, ChromaDB · source attribution &amp; citation</dd></div>
+  <div><dt>Agentic AI</dt><dd>LangGraph, CrewAI, LangChain, Model Context Protocol · planner-executor patterns, tool-augmented workflows, prompt/LLM lifecycle management</dd></div>
+  <div><dt>NLP &amp; ML</dt><dd>HuggingFace Transformers, spaCy, scikit-learn, XGBoost, PyTorch · NER, classification, information extraction, OCR (Tesseract, Azure Document Intelligence)</dd></div>
+  <div><dt>Cloud &amp; MLOps</dt><dd>Azure (OpenAI Service, ML, Functions, Container Apps), AWS (SageMaker, Lambda, S3) · Airflow, MLflow, Kafka, Docker, FastAPI · CI/CD for ML, observability, drift detection</dd></div>
+  <div><dt>Engineering</dt><dd>Python (advanced), Bash · REST API design, PostgreSQL, MongoDB · AI dev tools (Claude Code, Copilot) used deliberately in daily workflow</dd></div>
+</dl>
+
+<h2>Education &amp; Certifications</h2>
+<div class="edu"><b>M.Tech, Electronics Engineering</b> — Walchand College of Engineering, Sangli (2016) · <b>B.E., E&amp;TC</b> — RIT, Islampur (2012)</div>
+<div class="edu">Generative AI Nanodegree — Udacity (2024) · MLOps Engineer Nanodegree — Udacity (2023) · NLP Specialisation — DeepLearning.AI (2023)</div>
+
+<h2>Selected Projects <span style="font-size:8.6pt;color:#9a9280">— github.com/akshayDhotre</span></h2>
+<div class="proj"><b>Akshay Kosh</b> — local-first personal knowledge compiler: one-time cloud LLM compile to a markdown wiki, then fully local Q&amp;A via Ollama.</div>
+<div class="proj"><b>Crucible Eval</b> — generates ready-to-run LLM test artifacts (happy-path, adversarial, safety) for Promptfoo, DeepEval, and Ragas.</div>
+<div class="proj"><b>Wisdom RAG</b> — 3-stage hierarchical RAG over the Bhagavad Gita with commentary-enriched indexing, fully local via Ollama.</div>
+
+</body>
+</html>
