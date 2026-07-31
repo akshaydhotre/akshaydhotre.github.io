@@ -25,9 +25,9 @@ export function About() {
           I got here the long way — mainframes at IBM, then NLP and contract
           intelligence at Icertis (where ML, deep learning, and language models
           became my craft), then healthcare GenAI, now agentic AI for chip
-          design — every jump self-taught and learned by shipping. A new stack
-          or domain doesn&apos;t scare me. Modern AI tooling makes me faster,
-          but the thinking and the architecture stay mine.
+          design. Each move meant learning on the job, mostly by shipping
+          rather than studying first. Modern AI tooling makes me faster, but
+          the thinking and the architecture stay mine.
         </p>
         <p className="text-sm text-faint">
           M.Tech · Electronics Engineering · Walchand College of Engineering, 2016
@@ -35,6 +35,12 @@ export function About() {
           Generative AI Nanodegree (Udacity, 2024)
         </p>
       </div>
+
+      <p className="mt-8 max-w-xl text-[15px] leading-relaxed text-soft">
+        The tool follows the problem: rules when the answer can be written
+        down, a small model when the signal&apos;s in the data, an LLM when
+        the input is language, OCR when it&apos;s pixels.
+      </p>
 
       <div className="mt-8 flex max-w-lg flex-wrap gap-2">
         {focusAreas.map((area) => (

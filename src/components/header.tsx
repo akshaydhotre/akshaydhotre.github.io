@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { siteConfig } from "@/config/site";
+import { MethodMotif } from "@/components/method";
 
 const navItems = [
   { id: "now", label: "Now" },
@@ -89,6 +90,10 @@ export function Header() {
           अक्षय · ak-shay · &ldquo;the imperishable&rdquo;
         </p>
 
+        <div className="mt-8">
+          <MethodMotif />
+        </div>
+
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-soft">
           Simple rule, small model, or LLM with guardrails — whatever the problem
           actually needs. <LiveCounter />{" "}of production AI across contract
@@ -102,18 +107,6 @@ export function Header() {
           <a href={siteConfig.socials.linkedin} target="_blank" rel="noopener noreferrer" className="text-soft underline decoration-line underline-offset-4 transition-colors hover:text-accent hover:decoration-accent">linkedin</a>
           <a href={siteConfig.links.resume} target="_blank" rel="noopener noreferrer" title={`updated ${siteConfig.links.resumeUpdated}`} className="text-soft underline decoration-line underline-offset-4 transition-colors hover:text-accent hover:decoration-accent">résumé</a>
         </div>
-
-        {/* Gita 2.47 */}
-        <figure className="mt-14 max-w-xl border-l-2 border-accent/50 pl-5">
-          <p className="font-serif text-[15px] leading-relaxed text-soft">
-            कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।<br />
-            मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥
-          </p>
-          <figcaption className="mt-2 font-serif text-sm italic text-faint">
-            &ldquo;Act without attachment to outcomes — do your work, never for its fruits.&rdquo;
-            <span className="ml-1 not-italic">— Bhagavad Gita 2.47</span>
-          </figcaption>
-        </figure>
       </header>
     </>
   );

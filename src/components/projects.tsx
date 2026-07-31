@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { projects } from "@/data";
+import { projects, methods } from "@/data";
 import { siteConfig } from "@/config/site";
+import { MethodIcon } from "@/components/method";
 
 export function Projects() {
   return (
@@ -31,6 +32,18 @@ export function Projects() {
             <p className="mb-4 flex-1 text-sm leading-relaxed text-soft">
               {project.description}
             </p>
+
+            <div className="mb-3 flex flex-wrap gap-1.5">
+              {project.methods.map((key) => (
+                <span
+                  key={key}
+                  className="inline-flex items-center gap-1 rounded-full border border-line bg-paper px-2 py-0.5 font-mono text-[10px] text-soft"
+                >
+                  <MethodIcon node={key} className="h-3 w-3 text-accent" />
+                  {methods[key].name}
+                </span>
+              ))}
+            </div>
 
             <div className="flex flex-wrap gap-x-3 gap-y-1">
               {project.tags.map((tag) => (

@@ -18,8 +18,13 @@ export default function Home() {
         <Experience />
         <Projects />
 
-        <footer className="border-t border-line pt-6 font-mono text-xs text-faint">
-          {siteConfig.name} · {new Date().getFullYear()} · Pune, India
+        <footer className="border-t border-line pt-6">
+          <p className="mb-3 max-w-md text-sm italic text-faint">
+            Do the work well. The rest takes care of itself.
+          </p>
+          <p className="font-mono text-xs text-faint">
+            {siteConfig.name} · {new Date().getFullYear()} · Pune, India
+          </p>
         </footer>
       </main>
     </>
