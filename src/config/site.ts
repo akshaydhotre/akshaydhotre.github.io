@@ -1,7 +1,7 @@
 export const siteConfig = {
     name: "Akshay Dhotre",
-    title: "Senior AI Engineer | Generative & Agentic AI Systems",
-    description: "9.5 years in IT, including 6.5+ years building production-grade ML and Generative AI systems — hybrid AI platforms, RAG pipelines, agentic workflows, document intelligence, and production MLOps on Azure and AWS — with $1M+ in measurable business value delivered.",
+    title: "Staff AI Engineer | Agentic AI and Data Platforms",
+    description: "Staff AI Engineer building AI agents and data platforms for chip design. 10 years in IT, 7+ in production AI across legal, healthcare, and semiconductors.",
     email: "akshay.dhotre@zohomail.in",
     phone: "+91 9766115159",
     socials: {
