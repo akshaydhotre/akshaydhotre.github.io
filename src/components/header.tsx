@@ -31,13 +31,18 @@ function useActiveSection() {
 }
 
 function LiveCounter() {
-  const [elapsed, setElapsed] = useState<{ y: number; d: number } | null>(null);
+  const [elapsed, setElapsed] = useState<{ y: number; m: number } | null>(null);
 
   useEffect(() => {
     const t = setTimeout(() => {
       const start = new Date("2019-06-01T00:00:00");
-      const totalDays = Math.floor((Date.now() - start.getTime()) / (1000 * 60 * 60 * 24));
-      setElapsed({ y: Math.floor(totalDays / 365), d: totalDays % 365 });
+      const now = new Date();
+      const totalMonths =
+        (now.getFullYear() - start.getFullYear()) * 12 +
+        now.getMonth() -
+        start.getMonth() -
+        (now.getDate() < start.getDate() ? 1 : 0);
+      setElapsed({ y: Math.floor(totalMonths / 12), m: totalMonths % 12 });
     }, 0);
     return () => clearTimeout(t);
   }, []);
@@ -45,7 +50,7 @@ function LiveCounter() {
   if (!elapsed) return <span className="text-accent">…</span>;
   return (
     <span className="text-accent tabular-nums">
-      {elapsed.y} years {elapsed.d} days
+      {elapsed.y} years {elapsed.m} months
     </span>
   );
 }
