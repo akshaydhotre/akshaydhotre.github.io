@@ -5,7 +5,7 @@ export const nowContent = {
     text: "akshay-kosh",
     repo: "https://github.com/akshayDhotre/akshay-kosh",
   },
-  reading: "The DeepSeek Moment: A New Era of Efficiency, Intelligent Design, and Democratization; The Design of Everyday Things",
-  exploring: "Understanding workflows in the VLSI and EDA industry to support them with agentic AI-based workflows",
+  reading: "The DeepSeek Moment; The Design of Everyday Things",
+  exploring: "Agentic AI workflows for VLSI and EDA",
   updated: "Dec 2026",
 };
