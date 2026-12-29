@@ -1,7 +1,7 @@
 /**
  * The अ mark: dark strokes write अ; two slanted accent lines close its open
  * side into a damaru, an angular upright infinity — akshay, "the imperishable".
- * Same geometry in public/logo.svg; public/logo-mono.svg is अ alone.
+ * Master files and usage guidelines live in the separate akshay-logo repo.
  * src/app/icon.svg is a deliberately heavier cut so it holds up at 16px.
  */
 export function Logo({ className }: { className?: string }) {
