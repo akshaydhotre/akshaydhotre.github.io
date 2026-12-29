@@ -1,4 +1,5 @@
 import { ScrollProgress } from "@/components/scroll-progress";
+import { Logo } from "@/components/logo";
 import { Header } from "@/components/header";
 import { Now } from "@/components/now";
 import { About } from "@/components/about";
@@ -18,11 +19,16 @@ export default function Home() {
         <Experience />
         <Projects />
 
-        <footer className="border-t border-line pt-6">
-          <p className="mb-3 max-w-md text-sm italic text-faint">
+        <footer className="flex flex-col items-center border-t border-line pt-14 text-center">
+          <Logo className="h-14 w-14 text-ink" />
+          <p lang="sa" className="mt-6 text-lg text-ink">
+            कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।
+          </p>
+          <p className="mt-1 text-sm italic text-soft">
             Do the work well. The rest takes care of itself.
           </p>
-          <p className="font-mono text-xs text-faint">
+          <p className="mt-1 text-xs text-soft">Bhagavad Gita 2.47</p>
+          <p className="mt-10 font-mono text-xs text-faint">
             {siteConfig.name} · {new Date().getFullYear()} · Pune, India
           </p>
         </footer>

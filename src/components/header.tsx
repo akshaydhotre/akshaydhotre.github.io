@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { siteConfig } from "@/config/site";
-import { MethodMotif } from "@/components/method";
+import { Logo } from "@/components/logo";
 
 const navItems = [
   { id: "now", label: "Now" },
@@ -63,9 +63,8 @@ export function Header() {
       {/* Sticky top bar */}
       <div className="fixed inset-x-0 top-0 z-40 border-b border-line bg-paper/90 backdrop-blur">
         <div className="mx-auto flex max-w-3xl items-center justify-between px-6 py-3">
-          <a href="#top" className="font-serif text-lg text-ink">
-            <span className="text-accent">अ</span>
-            <span className="hidden sm:inline">&nbsp;Akshay Dhotre</span>
+          <a href="#top" aria-label="Back to top" className="-m-2 p-2 text-ink">
+            <Logo className="h-7 w-7" />
           </a>
           <nav className="flex items-center gap-4 text-sm sm:gap-6">
             {navItems.map(({ id, label }) => (
@@ -85,25 +84,20 @@ export function Header() {
 
       {/* Hero */}
       <header id="top" className="fade-in mx-auto max-w-3xl px-6 pt-32 pb-16">
-        <p className="mb-5 font-mono text-xs uppercase tracking-[0.25em] text-accent">
-          Staff AI Engineer · Agentic AI — Lattice Semiconductor
-        </p>
-        <h1 className="font-serif text-5xl tracking-tight text-ink sm:text-6xl">
+        <h1 className="font-serif text-5xl leading-none tracking-tight text-ink sm:text-7xl">
           Akshay Dhotre
         </h1>
-        <p className="mt-2 font-mono text-xs text-faint">
-          अक्षय · ak-shay · &ldquo;the imperishable&rdquo;
+        <p className="mt-6 text-lg text-ink">
+          Staff AI Engineer, Lattice Semiconductor
+        </p>
+        <p className="mt-1 text-sm text-soft">
+          <span lang="hi">अक्षय</span> (ak-shay) means &ldquo;the imperishable&rdquo;
         </p>
 
-        <div className="mt-8">
-          <MethodMotif />
-        </div>
-
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-soft">
-          Simple rule, small model, or LLM with guardrails — whatever the problem
-          actually needs. <LiveCounter />{" "}of production AI across contract
-          intelligence, clinical decisions, and chip design — domains that
-          don&apos;t forgive mistakes.
+          I build AI agents and the platforms they run on. <LiveCounter />{" "}of
+          production AI across contract intelligence, clinical decisions, and
+          now chip design: fields that don&apos;t forgive mistakes.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-sm">

@@ -10,7 +10,7 @@ export const experiences: Experience[] = [
         company: "Lattice Semiconductor",
         role: "Staff AI Engineer, Agentic AI",
         period: "May 2026 – Present",
-        description: "Focusing on the integration of intelligent orchestration frameworks and Retrieval-Augmented Generation (RAG) systems within the EDA software stack, accelerating development pipelines for low-power FPGAs.",
+        description: "Designing and building an agent and data platform for EDA, combining RAG, LLM orchestration, and data pipelines for low-power FPGA development. Defining reusable frameworks for agents and MCP servers — shared building blocks for different chip design workflows. Working with EDA and VLSI teams to translate engineering and business needs into platform design.",
     },
     {
         company: "Evolent Health International",

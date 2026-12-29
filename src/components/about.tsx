@@ -8,26 +8,34 @@ export function About() {
         <span className="h-px flex-1 self-center bg-line" />
       </h2>
 
-      <div className="max-w-xl space-y-4 text-[15px] leading-relaxed text-soft">
+      <div className="space-y-4 text-[15px] leading-relaxed text-soft">
         <p>
-          Staff AI Engineer with 10 years in IT — 7+ years designing and
-          deploying production AI systems across enterprise, healthcare, and
-          semiconductor EDA. Currently building LLM orchestration and RAG
-          pipelines for FPGA tooling at Lattice Semiconductor.
+          I&apos;m a Staff AI Engineer at Lattice Semiconductor, building an
+          agent and data platform for chip design. The goal is simple: give
+          engineers AI agents that understand their tools, their data, and the
+          way they already work.
         </p>
         <p>
-          Proven record of{" "}
-          <span className="font-medium text-ink">delivering $1M+ in business value</span>{" "}
-          through end-to-end AI system ownership: architecture, modelling, deployment,
-          observability, and continuous improvement.
+          That takes more than knowing AI models. Over 10 years in IT, 7+ of
+          them in AI, I&apos;ve picked up the pieces one job at a time:
+          enterprise systems at IBM, NLP and model fine-tuning at Icertis, then
+          healthcare AI at Evolent, where I took systems from idea to
+          production and{" "}
+          <span className="font-medium text-ink">delivered $1M+ in business value</span>.
+          Along the way I learned to deploy, monitor, and maintain what I
+          build, and to start from the business problem.
         </p>
         <p>
-          I got here the long way — mainframes at IBM, then NLP and contract
-          intelligence at Icertis (where ML, deep learning, and language models
-          became my craft), then healthcare GenAI, now agentic AI for chip
-          design. Each move meant learning on the job, mostly by shipping
-          rather than studying first. Modern AI tooling makes me faster, but
-          the thinking and the architecture stay mine.
+          Now I&apos;m putting those pieces together: designing MCP servers
+          that connect agents to engineering tools, the harnesses that keep
+          agents reliable, and shared frameworks that teams can reuse across
+          workflows.
+        </p>
+        <p>
+          It also brings me back to electronics, which I studied for my
+          master&apos;s. I&apos;m building on that base by learning how VLSI
+          and EDA teams work day to day, because the better I understand their
+          work, the more useful the platform becomes.
         </p>
         <p className="text-sm text-faint">
           M.Tech · Electronics Engineering · Walchand College of Engineering, 2016
@@ -36,13 +44,7 @@ export function About() {
         </p>
       </div>
 
-      <p className="mt-8 max-w-xl text-[15px] leading-relaxed text-soft">
-        The tool follows the problem: rules when the answer can be written
-        down, a small model when the signal&apos;s in the data, an LLM when
-        the input is language, OCR when it&apos;s pixels.
-      </p>
-
-      <div className="mt-8 flex max-w-lg flex-wrap gap-2">
+      <div className="mt-8 flex flex-wrap gap-2">
         {focusAreas.map((area) => (
           <span
             key={area}

@@ -26,8 +26,9 @@ export function Experience() {
             <span className="text-soft">Staff AI Engineer, Agentic AI</span>
           </div>
           <div className="space-y-2.5">
-            <Bullet>Integrating LLM orchestration frameworks and RAG systems into the EDA software stack for low-power FPGA development pipelines</Bullet>
-            <Bullet>Semiconductor EDA domain — precision, traceability, and determinism requirements shape every AI design decision</Bullet>
+            <Bullet>Agent and data platform for EDA — RAG, LLM orchestration, and data pipelines for low-power FPGA development</Bullet>
+            <Bullet>Reusable agent and MCP server frameworks — shared building blocks for different chip design workflows</Bullet>
+            <Bullet>Workflow discovery with EDA and VLSI teams — engineering and business needs translated into platform design</Bullet>
           </div>
         </div>
 
